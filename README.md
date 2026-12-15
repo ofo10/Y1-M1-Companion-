@@ -1,6 +1,7 @@
-<img width="1600" height="2042" alt="image" src="https://github.com/user-attachments/assets/0fe165b2-3177-4f32-8e9c-fa96de21212e" />
+
 # Y1-M1-Companion-
 Unofficial Android companion app for the YI M1 mirrorless camera: remote shooting, photo and video import, RAW developing and film looks. The official app is gone, so this replaces it.
+<img width="1600" height="2918" alt="image" src="https://github.com/user-attachments/assets/0b60e269-fc85-43f3-abe2-229619548018" />
 
 ## Features
 
